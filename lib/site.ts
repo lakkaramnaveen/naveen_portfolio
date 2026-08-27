@@ -9,7 +9,6 @@ export const SITE_URL = "https://naveenlakkaram.com";
 
 export const CONTACT_EMAIL = "lakkaramnaveenkumar@gmail.com";
 export const LINKEDIN_HREF = "https://www.linkedin.com/in/lakkaramnaveen/";
-// TODO: replace with your actual GitHub profile URL.
-export const GITHUB_HREF = "https://github.com/lakkaramnaveenkumar";
+export const GITHUB_HREF = "https://github.com/lakkaramnaveen";
 
 export const RESUME_PDF_HREF = "/assets/Naveen_Lakkaram_Resume.pdf";

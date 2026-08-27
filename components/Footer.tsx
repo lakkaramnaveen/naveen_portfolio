@@ -72,19 +72,6 @@ export function Footer() {
             <p className="text-[var(--color-text-muted)]">colophon</p>
             <p>inter · fraunces · jetbrains mono</p>
             <p>next.js · react three fiber</p>
-            <p>
-              design based on an{" "}
-              <a
-                href="https://github.com/ryanpolasky"
-                target="_blank"
-                rel="noreferrer noopener"
-                className="underline decoration-[var(--color-line-strong)] underline-offset-4 transition-colors hover:text-[var(--color-text)]"
-                data-hoverable
-              >
-                open-source site
-              </a>{" "}
-              by ryan polasky (mit)
-            </p>
           </div>
 
           <div
