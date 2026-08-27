@@ -193,6 +193,22 @@ export function ProjectPanel({
     <aside className="relative isolate flex max-h-[40svh] flex-col self-stretch overflow-hidden rounded-[1.5rem] border border-white/10 bg-[radial-gradient(circle_at_14%_0%,color-mix(in_oklab,var(--project-tint)_18%,transparent),transparent_34%),linear-gradient(135deg,rgba(255,255,255,0.12),rgba(255,255,255,0.045)_44%,rgba(255,255,255,0.075))] p-4 shadow-[0_24px_90px_-48px_rgba(0,0,0,0.9),inset_0_1px_0_rgba(255,255,255,0.12)] sm:max-h-[68svh] sm:rounded-[2rem] sm:p-7">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[linear-gradient(to_right,transparent,var(--project-tint),transparent)] opacity-70" />
       <div className="min-h-0 flex-1 overflow-hidden">
+        {project.headlineMetric ? (
+          <div className="mb-4 sm:mb-6">
+            <p
+              className="display text-[clamp(2rem,4vw,2.75rem)] leading-none tracking-tight"
+              style={{ color: "var(--project-tint)" }}
+            >
+              {project.headlineMetric.value}
+            </p>
+            <p
+              className="mt-1.5 text-[10.5px] uppercase tracking-[0.22em] text-[var(--color-text-invert-faint)]"
+              style={{ fontFamily: "var(--font-mono)" }}
+            >
+              {project.headlineMetric.label}
+            </p>
+          </div>
+        ) : null}
         <p className="text-[13px] leading-relaxed text-[var(--color-text-invert-muted)] sm:text-base">
           {project.body}
         </p>

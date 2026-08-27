@@ -7,11 +7,11 @@
   --color-stage: #0b0b0f;
   --color-stage-soft: #14131b;
   --color-text: #0e0d0b;
-  --color-text-muted: rgba(14, 13, 11, 0.66);
-  --color-text-faint: rgba(14, 13, 11, 0.42);
+  --color-text-muted: rgba(14, 13, 11, 0.7);
+  --color-text-faint: rgba(14, 13, 11, 0.52);
   --color-text-invert: #f4f2ee;
-  --color-text-invert-muted: rgba(244, 242, 238, 0.66);
-  --color-text-invert-faint: rgba(244, 242, 238, 0.42);
+  --color-text-invert-muted: rgba(244, 242, 238, 0.7);
+  --color-text-invert-faint: rgba(244, 242, 238, 0.52);
   --color-line: rgba(14, 13, 11, 0.1);
   --color-line-strong: rgba(14, 13, 11, 0.22);
   --color-line-invert: rgba(244, 242, 238, 0.1);

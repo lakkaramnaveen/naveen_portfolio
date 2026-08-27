@@ -196,9 +196,27 @@ export function MobileProjectsStack() {
 
               {/* BRIEF + SECTION HIGHLIGHTS */}
               <div className="mx-5 mt-5 rounded-[1.1rem] border border-white/10 bg-black/25 p-4 backdrop-blur-sm sm:mx-7 sm:mt-6 sm:grid sm:grid-cols-[minmax(0,1.1fr)_minmax(16rem,0.9fr)] sm:gap-5 sm:p-5">
-                <p className="text-[13px] leading-[1.55] text-white/72 sm:text-[14px] sm:leading-[1.65]">
-                  {project.body}
-                </p>
+                <div>
+                  {project.headlineMetric ? (
+                    <div className="mb-3">
+                      <p
+                        className="display text-[2rem] leading-none tracking-tight"
+                        style={{ color: tint }}
+                      >
+                        {project.headlineMetric.value}
+                      </p>
+                      <p
+                        className="mt-1 text-[9.5px] uppercase tracking-[0.22em] text-white/45"
+                        style={MONO}
+                      >
+                        {project.headlineMetric.label}
+                      </p>
+                    </div>
+                  ) : null}
+                  <p className="text-[13px] leading-[1.55] text-white/72 sm:text-[14px] sm:leading-[1.65]">
+                    {project.body}
+                  </p>
+                </div>
                 {topSections.length > 0 ? (
                   <div className="mt-4 grid gap-3 border-t border-white/10 pt-4 sm:mt-0 sm:border-l sm:border-t-0 sm:pl-5 sm:pt-0">
                     {topSections.map((section) => (

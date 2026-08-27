@@ -196,7 +196,10 @@ export function ProjectsRail() {
       if (!el || !nameEl) return;
       if (name && nameEl.textContent !== name) nameEl.textContent = name;
       el.style.opacity = `${tension}`;
-      el.style.transform = `translate3d(${direction * (1 - tension) * 30}px, 0, 0)`;
+      // rounding to whole pixels avoids sub-pixel transform jitter that
+      // reads as ghosted/doubled text on the blurred pill background.
+      const offsetPx = Math.round(direction * (1 - tension) * 30);
+      el.style.transform = `translate3d(${offsetPx}px, 0, 0)`;
       if (color) {
         const gradientDir = direction === 1 ? "to left" : "to right";
         el.style.background = `linear-gradient(${gradientDir}, color-mix(in oklab, ${color} 55%, transparent), color-mix(in oklab, ${color} 18%, transparent) 55%, transparent)`;
@@ -869,7 +872,7 @@ export function ProjectsRail() {
             aria-hidden
           >
             <div
-              className="pointer-events-none ml-5 flex items-center gap-4 rounded-full border border-white/25 bg-black/15 px-4 py-3 text-white/90 shadow-[0_0_50px_rgba(255,255,255,0.12)] backdrop-blur-md sm:ml-9"
+              className="pointer-events-none ml-5 flex items-center gap-4 rounded-full border border-white/25 bg-black/75 px-4 py-3 text-white/90 shadow-[0_0_50px_rgba(255,255,255,0.12)] backdrop-blur-md sm:ml-9"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               <span className="text-[18px] leading-none">←</span>
@@ -892,7 +895,7 @@ export function ProjectsRail() {
             aria-hidden
           >
             <div
-              className="pointer-events-none mr-5 flex items-center gap-4 rounded-full border border-white/25 bg-black/15 px-4 py-3 text-white/90 shadow-[0_0_50px_rgba(255,255,255,0.12)] backdrop-blur-md sm:mr-9"
+              className="pointer-events-none mr-5 flex items-center gap-4 rounded-full border border-white/25 bg-black/75 px-4 py-3 text-white/90 shadow-[0_0_50px_rgba(255,255,255,0.12)] backdrop-blur-md sm:mr-9"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               <span className="flex flex-col gap-1 text-right">
@@ -971,10 +974,10 @@ export function ProjectsRail() {
                     {projectNames[i]}
                   </span>
                   <span
-                    className={`block h-px w-full transition-colors duration-200 ${
+                    className={`block h-[3px] w-full rounded-full transition-colors duration-200 ${
                       i === activeIdx
                         ? "bg-[var(--bar-tint)]"
-                        : "bg-white/18 group-hover:bg-[var(--bar-tint)]"
+                        : "bg-white/28 group-hover:bg-[var(--bar-tint)]"
                     }`}
                   />
                 </button>

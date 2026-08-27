@@ -63,6 +63,9 @@ export interface Project {
   closingMedia?: ProjectMediaItem;
   tintHsl?: { h: number; s: number; l: number };
   enabled: boolean;
+  // headline stat shown alongside role/access on the intro spread; only
+  // set when there's a real measured result behind it (no invented numbers).
+  headlineMetric?: { value: string; label: string };
 }
 
 export const WIDTH_VW: Record<ProjectWidth, number> = {
@@ -97,6 +100,7 @@ export const PROJECTS: Project[] = [
       },
     ],
     tintHsl: { h: 217, s: 100, l: 53 },
+    headlineMetric: { value: "28%", label: "faster payment workflows" },
     enabled: true,
   },
   {
@@ -138,6 +142,7 @@ export const PROJECTS: Project[] = [
       },
     ],
     tintHsl: { h: 333, s: 76, l: 49 },
+    headlineMetric: { value: "45%", label: "faster listing search" },
     enabled: true,
   },
   {
@@ -164,6 +169,7 @@ export const PROJECTS: Project[] = [
       },
     ],
     tintHsl: { h: 262, s: 82, l: 58 },
+    headlineMetric: { value: "92%", label: "prediction accuracy" },
     enabled: true,
   },
   {
