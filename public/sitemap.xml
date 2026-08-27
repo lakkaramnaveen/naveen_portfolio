@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Hand-maintained. Keep in sync with enabled entries in lib/projects.ts
+  -> /work/<id>/. trailingSlash is true in next.config, so routes need the
+  trailing slash.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- home -->
+  <url>
+    <loc>https://naveenlakkaram.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- project write-ups -->
+  <url>
+    <loc>https://naveenlakkaram.com/work/edulink/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://naveenlakkaram.com/work/codetracker/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://naveenlakkaram.com/work/caribbeanbiz/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://naveenlakkaram.com/work/car-price-prediction/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://naveenlakkaram.com/work/smartspectra-macos/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
