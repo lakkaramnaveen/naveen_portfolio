@@ -1,5 +1,12 @@
 "use client";
 
+// hero glass cluster: instanced glowing block letters ("N" and friends)
+// tumbling/orbiting behind the headline, built from merged box geometries
+// sharing one MeshTransmissionMaterial. accent-reactive - recolors the live
+// material in place on accent change rather than rebuilding it, since
+// disposing a material destroys its compiled shader program and some GPUs
+// (Windows/ANGLE) stall for hundreds of ms re-translating it.
+
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   PerspectiveCamera,

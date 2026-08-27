@@ -1,5 +1,14 @@
 "use client";
 
+// horizontal-scroll "rail" for the projects section - desktop only (>=1280px;
+// MobileProjectsStack covers everything below that breakpoint, see the render
+// branch at the bottom of this file). pins the section and converts vertical
+// scroll into horizontal translateX across N ProjectPanel children, giving
+// each project its own scroll budget (slotWidths/slotBudgets) so wider
+// projects consume more scroll distance than narrow ones. also owns
+// idle-snap-to-boundary, wheel-direction classification for the next/prev
+// preview cues, and the click-to-jump tablist at the bottom of the stage.
+
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { CSSProperties } from "react";
 import { gsap } from "gsap";

@@ -1,5 +1,12 @@
 "use client";
 
+// kaleidoscope / infinity-mirror scene: reflective mirror walls surrounding a
+// glowing central sigil (dust ring, orbiting shards, inward-streaming energy
+// sparks) with a camera orbit + a narrow apex "dive" tied to scroll progress
+// over a 720vh arc, split into perceptual acts (ignition, apex, dive). the
+// heaviest scene on the page - see KaleidoscopeSection for the dynamic import
+// that keeps it out of the initial bundle.
+
 import { useEffect, useMemo, useRef, useState } from "react";
 import { MeshReflectorMaterial, PerspectiveCamera } from "@react-three/drei";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";

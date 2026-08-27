@@ -3,6 +3,13 @@
   "version": "1.0.0",
   "description": "Naveen Kumar Lakkaram's personal website. Next.js + react-three-fiber.",
   "private": true,
+  "author": "Naveen Kumar Lakkaram",
+  "license": "MIT",
+  "homepage": "https://naveenlakkaram.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lakkaramnaveen/naveen_portfolio.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
