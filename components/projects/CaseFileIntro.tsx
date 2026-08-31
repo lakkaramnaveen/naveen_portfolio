@@ -38,7 +38,7 @@ export function CaseFileIntro({
         style={{ fontFamily: "var(--font-mono)" }}
       >
         <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[linear-gradient(to_right,transparent,var(--project-tint),transparent)] opacity-70" />
-        <div className="mb-2.5 flex items-center gap-2 text-[9px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
+        <div className="mb-2.5 flex items-center gap-2 text-[11px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
           <span className="h-1 w-1 rounded-full bg-[var(--project-tint)] shadow-[0_0_10px_var(--project-tint)]" />
           <span>case file</span>
           <span className="h-px flex-1 bg-[var(--color-line-invert)] opacity-20" />
@@ -53,10 +53,10 @@ export function CaseFileIntro({
         >
           {vitals.map((v) => (
             <div key={v.label} className="flex flex-col gap-1">
-              <dt className="text-[8.5px] uppercase tracking-[0.24em] text-[var(--color-text-invert-faint)]">
+              <dt className="text-[10.5px] uppercase tracking-[0.24em] text-[var(--color-text-invert-faint)]">
                 {v.label}
               </dt>
-              <dd className="text-[12.5px] leading-tight text-[var(--color-text-invert)]">
+              <dd className="text-[14.5px] leading-tight text-[var(--color-text-invert)]">
                 {v.value}
               </dd>
             </div>

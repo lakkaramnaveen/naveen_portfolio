@@ -57,10 +57,10 @@ export function ProjectFullView({ project, tintColor }: ProjectFullViewProps) {
           className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2"
           style={{ fontFamily: "var(--font-mono)" }}
         >
-          <span className="text-[12px] uppercase tracking-[0.32em] text-[var(--color-text-invert)]">
+          <span className="text-[14px] uppercase tracking-[0.32em] text-[var(--color-text-invert)]">
             {project.index} {project.name.toLowerCase()}
           </span>
-          <span className="text-[11px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]">
+          <span className="text-[13px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]">
             {project.role}
           </span>
         </div>
@@ -81,7 +81,7 @@ export function ProjectFullView({ project, tintColor }: ProjectFullViewProps) {
         {/* body grid: long-form copy + stack/meta column */}
         <div className="grid gap-12 sm:grid-cols-[1.5fr_1fr] sm:items-start sm:gap-16">
           <div className="space-y-6">
-            <p className="text-[15px] leading-relaxed text-[var(--color-text-invert-muted)] sm:text-base">
+            <p className="text-[17px] leading-relaxed text-[var(--color-text-invert-muted)] sm:text-xl">
               {project.body}
             </p>
             {mediaItems.length > 0 ? (
@@ -115,7 +115,7 @@ export function ProjectFullView({ project, tintColor }: ProjectFullViewProps) {
                           <div className="h-2 w-2/5 rounded-full bg-white/10" />
                         </div>
                         <div
-                          className="text-[10px] uppercase tracking-[0.24em] text-[var(--color-text-invert-faint)]"
+                          className="text-[12px] uppercase tracking-[0.24em] text-[var(--color-text-invert-faint)]"
                           style={{ fontFamily: "var(--font-mono)" }}
                         >
                           {item.label}
@@ -133,7 +133,7 @@ export function ProjectFullView({ project, tintColor }: ProjectFullViewProps) {
             style={{ fontFamily: "var(--font-mono)" }}
           >
             <div className="space-y-3">
-              <p className="text-[10.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
+              <p className="text-[12.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
                 stack
               </p>
               <div className="flex flex-wrap gap-1.5">
@@ -146,17 +146,17 @@ export function ProjectFullView({ project, tintColor }: ProjectFullViewProps) {
             </div>
 
             <div className="space-y-3">
-              <p className="text-[10.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
+              <p className="text-[12.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
                 role
               </p>
-              <p className="text-[13px] text-[var(--color-text-invert)]">
+              <p className="text-[15px] text-[var(--color-text-invert)]">
                 {project.role}
               </p>
             </div>
 
             {project.href ? (
               <div className="space-y-3">
-                <p className="text-[10.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
+                <p className="text-[12.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
                   link
                 </p>
                 <Link
@@ -169,7 +169,7 @@ export function ProjectFullView({ project, tintColor }: ProjectFullViewProps) {
                       ? "noreferrer noopener"
                       : undefined
                   }
-                  className="group inline-flex items-center text-[13px] uppercase tracking-[0.22em] text-[var(--color-text-invert)] transition-colors hover:text-[var(--color-accent-soft)]"
+                  className="group inline-flex items-center text-[15px] uppercase tracking-[0.22em] text-[var(--color-text-invert)] transition-colors hover:text-[var(--color-accent-soft)]"
                   data-hoverable
                 >
                   <span className="border-b border-[var(--color-line-invert-strong)] pb-1 transition-colors group-hover:border-[var(--color-accent-soft)]">
@@ -179,10 +179,10 @@ export function ProjectFullView({ project, tintColor }: ProjectFullViewProps) {
               </div>
             ) : (
               <div className="space-y-3">
-                <p className="text-[10.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
+                <p className="text-[12.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]">
                   status
                 </p>
-                <p className="text-[13px] text-[var(--color-text-invert-muted)]">
+                <p className="text-[15px] text-[var(--color-text-invert-muted)]">
                   {project.hrefLabel ?? "in development"}
                 </p>
               </div>

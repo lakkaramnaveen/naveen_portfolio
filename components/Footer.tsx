@@ -8,6 +8,7 @@ import {
   LINKEDIN_HREF,
   RESUME_PDF_HREF,
 } from "@/lib/site";
+import { SceneErrorBoundary } from "@/components/SceneErrorBoundary";
 
 // decorative WebGL "period" at end of wordmark; ssr:false keeps three out of footer chunk.
 const ContactBlobView = dynamic(
@@ -59,14 +60,16 @@ export function Footer() {
               }}
               aria-hidden
             >
-              <ContactBlobView className="absolute inset-0" />
+              <SceneErrorBoundary>
+                <ContactBlobView className="absolute inset-0" />
+              </SceneErrorBoundary>
             </span>
           </span>
         </h2>
 
         <div className="mt-10 grid gap-8 sm:grid-cols-3 sm:gap-12">
           <div
-            className="space-y-1.5 text-[11px] uppercase tracking-[0.22em] text-[var(--color-text-faint)]"
+            className="space-y-1.5 text-[13px] uppercase tracking-[0.22em] text-[var(--color-text-faint)]"
             style={{ fontFamily: "var(--font-mono)" }}
           >
             <p className="text-[var(--color-text-muted)]">colophon</p>
@@ -75,7 +78,7 @@ export function Footer() {
           </div>
 
           <div
-            className="space-y-1.5 text-[11px] uppercase tracking-[0.22em] text-[var(--color-text-faint)]"
+            className="space-y-1.5 text-[13px] uppercase tracking-[0.22em] text-[var(--color-text-faint)]"
             style={{ fontFamily: "var(--font-mono)" }}
           >
             <p className="text-[var(--color-text-muted)]">elsewhere</p>
@@ -100,7 +103,7 @@ export function Footer() {
           </div>
 
           <div
-            className="flex flex-col gap-1.5 text-[11px] uppercase tracking-[0.22em] text-[var(--color-text-faint)] sm:items-end sm:text-right"
+            className="flex flex-col gap-1.5 text-[13px] uppercase tracking-[0.22em] text-[var(--color-text-faint)] sm:items-end sm:text-right"
             style={{ fontFamily: "var(--font-mono)" }}
           >
             <p className="text-[var(--color-text-muted)]">say hi</p>

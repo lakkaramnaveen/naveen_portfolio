@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import { useSectionTravel } from "@/lib/scroll";
+import { SceneErrorBoundary } from "@/components/SceneErrorBoundary";
 
 // dynamic-import keeps three.js + drei out of the initial chunk; the
 // decorative ribbon streams in after hydration.
@@ -117,26 +118,36 @@ interface Role {
   location: string;
   when: string;
   body: string;
-  metric: { value: string; label: string };
+  // not every role has a headline number worth leading with - omit rather
+  // than invent one (see lib/projects.ts's headlineMetric for the same rule).
+  metric?: { value: string; label: string };
 }
 
 const ROLES: Role[] = [
   {
-    company: "Cloudsky Solutions",
-    title: "Full Stack Developer",
-    type: "full-time",
-    location: "st. louis",
-    when: "jan 2024 → present",
-    body: "design and automate highly available aws infrastructure with terraform, docker, and kubernetes (eks); build jenkins + github actions pipelines for zero-downtime deploys; and wire up cloudwatch/prometheus/grafana monitoring that cut mean time to resolution by 35%. optimize backend services and postgres/redis-backed queries to shave ~25% off average api latency, and lean on ai-assisted development (copilot, llm apis) to speed up reviews and testing.",
+    company: "CloudSky Software",
+    title: "Full Stack Engineer",
+    type: "contract",
+    location: "united states",
+    when: "jan 2025 → present",
+    body: "own and maintain 5 of 1,000+ java microservices on the network dev team - including a wiring validator, an orchestrator, and core middleware - syncing weekly with a downstream application team on contract changes and releases. debug production issues by tracing failures through logs and cloudwatch/grafana dashboards, and automate deployment and infrastructure with terraform, docker, kubernetes (eks), and jenkins. optimize postgres/redis-backed queries to cut average api latency by ~25%, and lean on github copilot and llm apis (openai, claude, azure openai) to speed up debugging, review, and docs.",
     metric: { value: "60%", label: "faster deployments" },
+  },
+  {
+    company: "Techsara Solutions",
+    title: "Full Stack Engineer",
+    type: "full-time",
+    location: "united states",
+    when: "may 2024 → jan 2025",
+    body: "built and maintained features for a network-device validation application on the networking team, running automated checks against device configurations to catch issues before they reached production networks. debugged and fixed defects reported by network engineers, tracing issues from the ui/api layer down through device-check logic to root cause, and wrote tests covering new checks and bug fixes.",
   },
   {
     company: "Capgemini",
     title: "Full Stack Developer",
     type: "client: discover financial services",
     location: "hyderabad",
-    when: "oct 2020 → oct 2022",
-    body: "built java backend rest apis for \"action,\" a fraud-investigation tool used by call center agents to resolve cases in real time, holding sub-200ms average response across a 20+ microservice architecture. wrote junit tests to ~85% coverage, ran ci/cd through jenkins/docker/kubernetes onto pivotal cloud foundry, and used terraform/cloudformation to keep availability at 99.9%.",
+    when: "jan 2020 → oct 2022",
+    body: "built java backend rest apis for orion, a fraud-investigation platform with an angular frontend used by call center agents to resolve cases in real time, as part of a 20+ microservice architecture. debugged issues surfaced during the migration of legacy core java systems to microservices, wrote junit tests to ~85% coverage, and ran ci/cd through jenkins/docker/kubernetes onto pivotal cloud foundry for a platform handling 500,000+ requests daily. automated infrastructure with terraform/cloudformation to hold 99.9% availability and cut provisioning time 70%, and cut recurring incidents 30% through log analysis and root cause investigation.",
     metric: { value: "500K+", label: "daily api requests" },
   },
 ];
@@ -145,7 +156,15 @@ const ROLES: Role[] = [
 const SKILL_GROUPS: { label: string; items: string[] }[] = [
   {
     label: "languages",
-    items: ["Java", "TypeScript", "JavaScript", "Angular", "React", "HTML/CSS"],
+    items: [
+      "Java",
+      "TypeScript",
+      "JavaScript",
+      "Angular",
+      "React",
+      "Node.js",
+      "HTML/CSS",
+    ],
   },
   {
     label: "backend / apis",
@@ -177,9 +196,20 @@ const SKILL_GROUPS: { label: string; items: string[] }[] = [
       "MongoDB",
       "Redis",
       "Oracle",
+      "SQL Server",
       "JUnit",
       "Mockito",
       "Selenium",
+    ],
+  },
+  {
+    label: "ai / observability",
+    items: [
+      "GitHub Copilot",
+      "LLM APIs",
+      "Prometheus",
+      "Grafana",
+      "ELK Stack",
     ],
   },
 ];
@@ -212,10 +242,19 @@ export function AboutSection() {
               className="absolute inset-0 h-full w-full"
             />
           ) : (
-            <RibbonView3D
-              progress={progress}
-              className="absolute inset-0 h-full w-full"
-            />
+            <SceneErrorBoundary
+              fallback={
+                <RibbonFallback
+                  progress={progress}
+                  className="absolute inset-0 h-full w-full"
+                />
+              }
+            >
+              <RibbonView3D
+                progress={progress}
+                className="absolute inset-0 h-full w-full"
+              />
+            </SceneErrorBoundary>
           )}
         </div>
       </div>
@@ -255,14 +294,14 @@ export function AboutSection() {
           </h2>
 
           <div className="mt-12 grid max-w-5xl gap-10 sm:mt-20 sm:grid-cols-2">
-            <p className="text-base leading-relaxed text-[var(--color-text-muted)] sm:text-lg">
-              i&apos;m a software engineer with 4+ years building backend apis
+            <p className="text-xl leading-relaxed text-[var(--color-text-muted)] sm:text-2xl">
+              i&apos;m a software engineer with 5+ years building backend apis
               and microservices for high-volume financial and
               fraud-management platforms, plus cloud infrastructure
               automation on aws and azure. i hold a master&apos;s in computer
               science from the university of central missouri.
             </p>
-            <p className="text-base leading-relaxed text-[var(--color-text-muted)] sm:text-lg">
+            <p className="text-xl leading-relaxed text-[var(--color-text-muted)] sm:text-2xl">
               i care about apis that stay fast under real load and
               infrastructure that doesn&apos;t page anyone at 3am.
               increasingly i lean on ai-assisted development - copilot, llm
@@ -323,11 +362,11 @@ export function AboutSection() {
           {ROLES.map((role, i) => (
             <article
               key={`${role.company}-${role.title}`}
-              className="relative isolate grid items-start gap-8 overflow-hidden rounded-[1.75rem] border border-[rgba(14,13,11,0.08)] bg-[rgba(248,247,243,0.62)] px-5 py-8 shadow-[0_18px_60px_-30px_rgba(14,13,11,0.28),inset_0_1px_0_rgba(255,255,255,0.55)] backdrop-blur-[14px] backdrop-saturate-[1.15] before:pointer-events-none before:absolute before:inset-0 before:-z-10 before:bg-[linear-gradient(135deg,rgba(255,255,255,0.55),rgba(255,255,255,0.05)_55%,rgba(255,255,255,0.22))] sm:grid-cols-[1fr_220px] sm:gap-12 sm:px-8 sm:py-10 md:px-10 md:py-12 [&+article]:mt-4 sm:[&+article]:mt-5"
+              className={`relative isolate grid items-start gap-8 overflow-hidden rounded-[1.75rem] border border-[rgba(14,13,11,0.08)] bg-[rgba(248,247,243,0.62)] px-5 py-8 shadow-[0_18px_60px_-30px_rgba(14,13,11,0.28),inset_0_1px_0_rgba(255,255,255,0.55)] backdrop-blur-[14px] backdrop-saturate-[1.15] before:pointer-events-none before:absolute before:inset-0 before:-z-10 before:bg-[linear-gradient(135deg,rgba(255,255,255,0.55),rgba(255,255,255,0.05)_55%,rgba(255,255,255,0.22))] sm:gap-12 sm:px-8 sm:py-10 md:px-10 md:py-12 [&+article]:mt-4 sm:[&+article]:mt-5 ${role.metric ? "sm:grid-cols-[1fr_220px]" : "sm:grid-cols-1"}`}
             >
               <div>
                 <p
-                  className="text-[10.5px] uppercase tracking-[0.28em] text-[var(--color-text-faint)]"
+                  className="text-[12.5px] uppercase tracking-[0.28em] text-[var(--color-text-faint)]"
                   style={{ fontFamily: "var(--font-mono)" }}
                 >
                   0{i + 1}.
@@ -346,26 +385,28 @@ export function AboutSection() {
                   </span>
                 </h4>
                 <p
-                  className="mt-3 text-[11px] uppercase tracking-[0.22em] text-[var(--color-text-muted)]"
+                  className="mt-3 text-[13px] uppercase tracking-[0.22em] text-[var(--color-text-muted)]"
                   style={{ fontFamily: "var(--font-mono)" }}
                 >
                   {role.type} · {role.location} · {role.when}
                 </p>
-                <p className="mt-6 max-w-[60ch] text-[15px] leading-relaxed text-[var(--color-text-muted)] sm:text-base">
+                <p className="mt-6 max-w-[60ch] text-[17px] leading-relaxed text-[var(--color-text-muted)] sm:text-xl">
                   {role.body}
                 </p>
               </div>
-              <div className="sm:text-right">
-                <p className="display text-[clamp(2.2rem,4.5vw,3.6rem)] leading-none tracking-tight text-[var(--color-accent)]">
-                  {role.metric.value}
-                </p>
-                <p
-                  className="mt-2 text-[10.5px] uppercase tracking-[0.22em] text-[var(--color-text-faint)]"
-                  style={{ fontFamily: "var(--font-mono)" }}
-                >
-                  {role.metric.label}
-                </p>
-              </div>
+              {role.metric && (
+                <div className="sm:text-right">
+                  <p className="display text-[clamp(2.2rem,4.5vw,3.6rem)] leading-none tracking-tight text-[var(--color-accent)]">
+                    {role.metric.value}
+                  </p>
+                  <p
+                    className="mt-2 text-[12.5px] uppercase tracking-[0.22em] text-[var(--color-text-faint)]"
+                    style={{ fontFamily: "var(--font-mono)" }}
+                  >
+                    {role.metric.label}
+                  </p>
+                </div>
+              )}
             </article>
           ))}
         </div>

@@ -34,10 +34,10 @@ export function CombinedEditorialSpread({
           className="flex items-baseline justify-between gap-6 text-[var(--color-text-invert-faint)]"
           style={{ fontFamily: "var(--font-mono)" }}
         >
-          <span className="text-[11px] uppercase tracking-[0.32em] text-[var(--color-text-invert)]">
+          <span className="text-[13px] uppercase tracking-[0.32em] text-[var(--color-text-invert)]">
             {project.index}
           </span>
-          <span className="hidden text-[11px] uppercase tracking-[0.28em] sm:inline">
+          <span className="hidden text-[13px] uppercase tracking-[0.28em] sm:inline">
             {sections.length} sections · overview
           </span>
         </div>
@@ -52,7 +52,7 @@ export function CombinedEditorialSpread({
           {closingMedia ? (
             <div className="relative isolate flex min-h-0 flex-col gap-3">
               <div
-                className="flex items-center gap-2 text-[10px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]"
+                className="flex items-center gap-2 text-[12px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]"
                 style={{ fontFamily: "var(--font-mono)" }}
               >
                 <span className="h-1 w-1 rounded-full bg-[var(--project-tint)] shadow-[0_0_10px_var(--project-tint)]" />
@@ -73,7 +73,7 @@ export function CombinedEditorialSpread({
             >
               <div className="pointer-events-none absolute -left-4 top-0 h-[55%] w-px bg-[linear-gradient(to_bottom,transparent,var(--project-tint),transparent)] opacity-60" />
               <div
-                className="mb-3 flex items-center gap-2 text-[10px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]"
+                className="mb-3 flex items-center gap-2 text-[12px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]"
                 style={{ fontFamily: "var(--font-mono)" }}
               >
                 <span className="text-[var(--project-tint)]">
@@ -85,7 +85,7 @@ export function CombinedEditorialSpread({
               <h4 className="display max-w-[16ch] text-[clamp(1.4rem,2.1vw,2.3rem)] leading-[0.98] tracking-[-0.035em] text-[var(--color-text-invert)]">
                 {section.title}
               </h4>
-              <p className="mt-4 text-[clamp(0.85rem,0.95vw,0.98rem)] leading-relaxed text-[var(--color-text-invert-muted)]">
+              <p className="mt-4 text-[clamp(1rem,1.05vw,1.13rem)] leading-relaxed text-[var(--color-text-invert-muted)]">
                 {section.body}
               </p>
               {(section.points?.length ?? 0) > 0 ? (
@@ -93,10 +93,10 @@ export function CombinedEditorialSpread({
                   {section.points!.map((point, i) => (
                     <li
                       key={point}
-                      className="grid grid-cols-[auto_1fr] items-baseline gap-3 text-[11.5px] leading-snug text-[var(--color-text-invert-muted)]"
+                      className="grid grid-cols-[auto_1fr] items-baseline gap-3 text-[14.5px] leading-snug text-[var(--color-text-invert-muted)]"
                     >
                       <span
-                        className="text-[9.5px] uppercase tracking-[0.18em] text-[var(--project-tint)]"
+                        className="text-[12.5px] uppercase tracking-[0.18em] text-[var(--project-tint)]"
                         style={{ fontFamily: "var(--font-mono)" }}
                       >
                         → {String(i + 1).padStart(2, "0")}

@@ -299,7 +299,7 @@ export function Nav() {
             href="/"
             onClick={handleHomeClick}
             onClickCapture={handleHomeClick}
-            className="px-3 py-1.5 text-[12px] tracking-tight text-[var(--color-text)] hover:text-[var(--color-accent)] transition-colors"
+            className="px-3 py-1.5 text-[14px] tracking-tight text-[var(--color-text)] hover:text-[var(--color-accent)] transition-colors"
             data-hoverable
           >
             <span className="font-medium">naveen lakkaram</span>
@@ -314,7 +314,7 @@ export function Nav() {
               href={`#${s.id}`}
               onClick={(e) => handleNavClick(e, s.id)}
               onClickCapture={(e) => handleNavClick(e, s.id)}
-              className={`relative px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] transition-colors ${
+              className={`relative px-3 py-1.5 text-[13px] uppercase tracking-[0.18em] transition-colors ${
                 active === s.id
                   ? "text-[var(--color-text)]"
                   : "text-[var(--color-text-muted)] hover:text-[var(--color-text)]"
@@ -401,7 +401,7 @@ export function Nav() {
                 data-hoverable
               >
                 <span
-                  className="text-[10px] uppercase tracking-[0.24em] text-[var(--color-text-faint)]"
+                  className="text-[12px] uppercase tracking-[0.24em] text-[var(--color-text-faint)]"
                   style={{ fontFamily: "var(--font-mono)" }}
                 >
                   0{SECTIONS.indexOf(s) + 1}
@@ -411,7 +411,7 @@ export function Nav() {
             ))}
           </nav>
           <div
-            className="mt-auto flex flex-col gap-2 text-[11px] uppercase tracking-[0.22em] text-[var(--color-text-muted)]"
+            className="mt-auto flex flex-col gap-2 text-[13px] uppercase tracking-[0.22em] text-[var(--color-text-muted)]"
             style={{ fontFamily: "var(--font-mono)" }}
           >
             <a

@@ -7,7 +7,7 @@ export const SITE_ROLE_LONG = "software engineer · backend + cloud infrastructu
 export const SITE_LOCATION = "st. louis, mo";
 export const SITE_URL = "https://naveenlakkaram.com";
 
-export const CONTACT_EMAIL = "lakkaramnaveenkumar@gmail.com";
+export const CONTACT_EMAIL = "lakkaramnaveen4488@gmail.com";
 export const LINKEDIN_HREF = "https://www.linkedin.com/in/lakkaramnaveen/";
 export const GITHUB_HREF = "https://github.com/lakkaramnaveen";
 

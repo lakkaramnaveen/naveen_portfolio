@@ -9,7 +9,7 @@ import "./globals.css";
 const OG_IMAGE = `${SITE_URL}/assets/images/site-preview.png`;
 const OG_IMAGE_ALT = "Hero section for Naveen Lakkaram's personal site";
 const SHORT_DESCRIPTION =
-  "Software Engineer. Backend APIs, microservices, and cloud infrastructure on AWS and Azure. MS Computer Science, University of Central Missouri.";
+  "Software Engineer. 5+ years building backend APIs, microservices, and cloud infrastructure on AWS and Azure. MS Computer Science, University of Central Missouri.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -105,7 +105,7 @@ const JSON_LD = {
       email: `mailto:${CONTACT_EMAIL}`,
       jobTitle: "Software Engineer",
       description:
-        "Software Engineer with 4+ years building backend APIs, microservices, and cloud infrastructure automation on AWS and Azure.",
+        "Software Engineer with 5+ years building backend APIs, microservices, and cloud infrastructure automation on AWS and Azure.",
       address: {
         "@type": "PostalAddress",
         addressLocality: "St. Louis",
@@ -119,7 +119,7 @@ const JSON_LD = {
       },
       worksFor: {
         "@type": "Organization",
-        name: "Cloudsky Solutions",
+        name: "CloudSky Software",
       },
       knowsAbout: [
         "Software Engineering",

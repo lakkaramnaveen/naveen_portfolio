@@ -45,7 +45,7 @@ export function MobileProjectsStack() {
       <header className="relative z-10 mx-auto mb-6 flex max-w-[58rem] items-end justify-between gap-4 px-1 sm:mb-8">
         <div>
           <p
-            className="flex items-center gap-2 text-[9.5px] uppercase tracking-[0.32em] text-white/45"
+            className="flex items-center gap-2 text-[11.5px] uppercase tracking-[0.32em] text-white/45"
             style={MONO}
           >
             <span className="h-px w-6 bg-white/30" />
@@ -58,7 +58,7 @@ export function MobileProjectsStack() {
           </h2>
         </div>
         <p
-          className="mb-1 text-right text-[9px] uppercase tracking-[0.26em] text-white/38 sm:text-[10px]"
+          className="mb-1 text-right text-[11px] uppercase tracking-[0.26em] text-white/38 sm:text-[12px]"
           style={MONO}
         >
           {String(projects.length).padStart(2, "0")}
@@ -116,7 +116,7 @@ export function MobileProjectsStack() {
 
               {/* HEADER ROW: index + role */}
               <div
-                className="flex items-center justify-between gap-3 px-5 pt-5 text-[10px] uppercase tracking-[0.28em] text-white/55 sm:px-7 sm:pt-7 sm:text-[10.5px]"
+                className="flex items-center justify-between gap-3 px-5 pt-5 text-[12px] uppercase tracking-[0.28em] text-white/55 sm:px-7 sm:pt-7 sm:text-[12.5px]"
                 style={MONO}
               >
                 <span className="flex items-center gap-2 text-white/80">
@@ -154,7 +154,7 @@ export function MobileProjectsStack() {
                       }}
                     />
                     <p
-                      className="absolute bottom-3 left-3 flex items-center gap-2 text-[9px] uppercase tracking-[0.28em] text-white/85"
+                      className="absolute bottom-3 left-3 flex items-center gap-2 text-[11px] uppercase tracking-[0.28em] text-white/85"
                       style={MONO}
                     >
                       <span
@@ -206,14 +206,14 @@ export function MobileProjectsStack() {
                         {project.headlineMetric.value}
                       </p>
                       <p
-                        className="mt-1 text-[9.5px] uppercase tracking-[0.22em] text-white/45"
+                        className="mt-1 text-[11.5px] uppercase tracking-[0.22em] text-white/45"
                         style={MONO}
                       >
                         {project.headlineMetric.label}
                       </p>
                     </div>
                   ) : null}
-                  <p className="text-[13px] leading-[1.55] text-white/72 sm:text-[14px] sm:leading-[1.65]">
+                  <p className="text-[15px] leading-[1.55] text-white/72 sm:text-[16px] sm:leading-[1.65]">
                     {project.body}
                   </p>
                 </div>
@@ -222,12 +222,12 @@ export function MobileProjectsStack() {
                     {topSections.map((section) => (
                       <div key={section.eyebrow}>
                         <p
-                          className="text-[9.5px] uppercase tracking-[0.26em] text-[color-mix(in_oklab,var(--project-tint)_78%,white)]"
+                          className="text-[11.5px] uppercase tracking-[0.26em] text-[color-mix(in_oklab,var(--project-tint)_78%,white)]"
                           style={MONO}
                         >
                           {section.eyebrow}
                         </p>
-                        <p className="mt-1 text-[13px] leading-[1.3] text-white/85 sm:text-[14px]">
+                        <p className="mt-1 text-[15px] leading-[1.3] text-white/85 sm:text-[16px]">
                           {section.title}
                         </p>
                       </div>
@@ -254,7 +254,7 @@ export function MobileProjectsStack() {
                     href={primaryHref}
                     target={hrefIsExternal ? "_blank" : undefined}
                     rel={hrefIsExternal ? "noreferrer noopener" : undefined}
-                    className="group relative inline-flex h-12 flex-1 min-w-[160px] items-center justify-between gap-2 overflow-hidden rounded-full border px-5 text-[11.5px] uppercase tracking-[0.24em] text-white transition-colors sm:h-[3.25rem] sm:min-w-[220px]"
+                    className="group relative inline-flex h-12 flex-1 min-w-[160px] items-center justify-between gap-2 overflow-hidden rounded-full border px-5 text-[13.5px] uppercase tracking-[0.24em] text-white transition-colors sm:h-[3.25rem] sm:min-w-[220px]"
                     style={{
                       fontFamily: "var(--font-mono)",
                       borderColor:
@@ -268,7 +268,7 @@ export function MobileProjectsStack() {
                   </Link>
                 ) : (
                   <span
-                    className="inline-flex h-12 flex-1 min-w-[160px] items-center justify-between gap-2 rounded-full border border-dashed border-white/15 px-5 text-[11.5px] uppercase tracking-[0.24em] text-white/55 sm:h-[3.25rem] sm:min-w-[220px]"
+                    className="inline-flex h-12 flex-1 min-w-[160px] items-center justify-between gap-2 rounded-full border border-dashed border-white/15 px-5 text-[13.5px] uppercase tracking-[0.24em] text-white/55 sm:h-[3.25rem] sm:min-w-[220px]"
                     style={MONO}
                   >
                     <span>{project.hrefLabel ?? "internal"}</span>

@@ -40,7 +40,7 @@ export function Lightbox({ item, onClose }: LightboxProps) {
       <button
         type="button"
         onClick={onClose}
-        className="absolute right-5 top-5 z-10 flex h-10 items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 text-[11px] uppercase tracking-[0.28em] text-white backdrop-blur transition-colors hover:bg-white/20"
+        className="absolute right-5 top-5 z-10 flex h-10 items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 text-[13px] uppercase tracking-[0.28em] text-white backdrop-blur transition-colors hover:bg-white/20"
         style={{ fontFamily: "var(--font-mono)" }}
         aria-label="close preview"
         data-hoverable
@@ -64,7 +64,7 @@ export function Lightbox({ item, onClose }: LightboxProps) {
         />
         {item.label ? (
           <div
-            className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 rounded-full border border-white/15 bg-black/55 px-4 py-2 text-[11px] uppercase tracking-[0.28em] text-white/85 backdrop-blur"
+            className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 rounded-full border border-white/15 bg-black/55 px-4 py-2 text-[13px] uppercase tracking-[0.28em] text-white/85 backdrop-blur"
             style={{ fontFamily: "var(--font-mono)" }}
           >
             {item.label}

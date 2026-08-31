@@ -133,7 +133,7 @@ export function ProjectPanel({
         {project.index}
       </span>
       <p
-        className="relative z-10 mb-5 text-[10.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]"
+        className="relative z-10 mb-5 text-[12.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]"
         style={{ fontFamily: "var(--font-mono)" }}
       >
         selected system
@@ -202,30 +202,30 @@ export function ProjectPanel({
               {project.headlineMetric.value}
             </p>
             <p
-              className="mt-1.5 text-[10.5px] uppercase tracking-[0.22em] text-[var(--color-text-invert-faint)]"
+              className="mt-1.5 text-[12.5px] uppercase tracking-[0.22em] text-[var(--color-text-invert-faint)]"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               {project.headlineMetric.label}
             </p>
           </div>
         ) : null}
-        <p className="text-[13px] leading-relaxed text-[var(--color-text-invert-muted)] sm:text-base">
+        <p className="text-[15px] leading-relaxed text-[var(--color-text-invert-muted)] sm:text-xl">
           {project.body}
         </p>
         <div className="mt-4 grid gap-3 border-t border-white/10 pt-4 sm:mt-7 sm:gap-5 sm:pt-6 sm:grid-cols-2">
           <div style={{ fontFamily: "var(--font-mono)" }}>
-            <p className="text-[10.5px] uppercase tracking-[0.3em] text-[var(--color-text-invert-faint)]">
+            <p className="text-[12.5px] uppercase tracking-[0.3em] text-[var(--color-text-invert-faint)]">
               role
             </p>
-            <p className="mt-2 text-[13px] text-[var(--color-text-invert)]">
+            <p className="mt-2 text-[15px] text-[var(--color-text-invert)]">
               {project.role}
             </p>
           </div>
           <div style={{ fontFamily: "var(--font-mono)" }}>
-            <p className="text-[10.5px] uppercase tracking-[0.3em] text-[var(--color-text-invert-faint)]">
+            <p className="text-[12.5px] uppercase tracking-[0.3em] text-[var(--color-text-invert-faint)]">
               access
             </p>
-            <p className="mt-2 text-[13px] text-[var(--color-text-invert-muted)]">
+            <p className="mt-2 text-[15px] text-[var(--color-text-invert-muted)]">
               {accessLabel}
             </p>
           </div>
@@ -237,7 +237,7 @@ export function ProjectPanel({
             href={project.href}
             target={linkIsExternal ? "_blank" : undefined}
             rel={linkIsExternal ? "noreferrer noopener" : undefined}
-            className="group inline-flex h-[42px] items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-5 text-[12px] uppercase tracking-[0.24em] text-[var(--color-text-invert)] transition-colors hover:border-[var(--project-tint)] hover:bg-white/[0.1]"
+            className="group inline-flex h-[42px] items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-5 text-[14px] uppercase tracking-[0.24em] text-[var(--color-text-invert)] transition-colors hover:border-[var(--project-tint)] hover:bg-white/[0.1]"
             style={{ fontFamily: "var(--font-mono)" }}
             data-hoverable
           >
@@ -253,7 +253,7 @@ export function ProjectPanel({
             rel="noreferrer noopener"
             className={
               repo.label
-                ? "group inline-flex h-[42px] items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 text-[12px] uppercase tracking-[0.24em] text-[var(--color-text-invert)] transition-colors hover:border-[var(--project-tint)] hover:bg-white/[0.1]"
+                ? "group inline-flex h-[42px] items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 text-[14px] uppercase tracking-[0.24em] text-[var(--color-text-invert)] transition-colors hover:border-[var(--project-tint)] hover:bg-white/[0.1]"
                 : "group inline-flex h-[42px] w-[42px] items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-[var(--color-text-invert)] transition-colors hover:border-[var(--project-tint)] hover:bg-white/[0.1]"
             }
             style={{ fontFamily: "var(--font-mono)" }}
@@ -326,14 +326,14 @@ export function ProjectPanel({
               className="flex items-baseline justify-between gap-6 text-[var(--color-text-invert-faint)]"
               style={{ fontFamily: "var(--font-mono)" }}
             >
-              <span className="text-[11px] uppercase tracking-[0.32em] text-[var(--color-text-invert)]">
+              <span className="text-[13px] uppercase tracking-[0.32em] text-[var(--color-text-invert)]">
                 {String(index + 1).padStart(2, "0")}
                 <span className="mx-2 text-[var(--color-text-invert-faint)]">
                   /
                 </span>
                 {String(total).padStart(2, "0")}
               </span>
-              <span className="hidden text-[11px] uppercase tracking-[0.28em] sm:inline">
+              <span className="hidden text-[13px] uppercase tracking-[0.28em] sm:inline">
                 {project.role}
               </span>
             </div>
@@ -376,11 +376,11 @@ export function ProjectPanel({
                     className="flex items-baseline justify-between gap-6 text-[var(--color-text-invert-faint)]"
                     style={{ fontFamily: "var(--font-mono)" }}
                   >
-                    <span className="text-[11px] uppercase tracking-[0.32em] text-[var(--color-text-invert)]">
+                    <span className="text-[13px] uppercase tracking-[0.32em] text-[var(--color-text-invert)]">
                       {project.index}{" "}
                       {String(sectionIndex + 1).padStart(2, "0")}
                     </span>
-                    <span className="hidden text-[11px] uppercase tracking-[0.28em] sm:inline">
+                    <span className="hidden text-[13px] uppercase tracking-[0.28em] sm:inline">
                       {section.eyebrow}
                     </span>
                   </div>

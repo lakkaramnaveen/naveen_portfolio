@@ -9,6 +9,7 @@ import { ProjectsRail } from "@/components/ProjectsRail";
 import { FluidParticleBand } from "@/components/FluidParticleBand";
 import { Footer } from "@/components/Footer";
 import { OilFilmRippleUnlock } from "@/components/OilFilmRippleUnlock";
+import { SceneErrorBoundary } from "@/components/SceneErrorBoundary";
 
 export default function HomePage() {
   return (
@@ -23,7 +24,9 @@ export default function HomePage() {
         aria-label="intro"
       >
         <HeroStage>
-          <HeroClusterView className="pointer-events-none absolute inset-0" />
+          <SceneErrorBoundary>
+            <HeroClusterView className="pointer-events-none absolute inset-0" />
+          </SceneErrorBoundary>
           <OilFilmRippleUnlock />
           <div className="stage-edge" aria-hidden />
 
@@ -38,13 +41,13 @@ export default function HomePage() {
           <div className="absolute inset-0 z-30 flex flex-col justify-between p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:p-12 md:p-16">
             <div className="flex items-start justify-between">
               <p
-                className="text-[10.5px] uppercase tracking-[0.32em] text-white/75 [text-shadow:0_1px_6px_rgba(0,0,0,0.7)] sm:text-white/55 sm:[text-shadow:none]"
+                className="text-[12.5px] uppercase tracking-[0.32em] text-white/75 [text-shadow:0_1px_6px_rgba(0,0,0,0.7)] sm:text-white/55 sm:[text-shadow:none]"
                 style={{ fontFamily: "var(--font-mono)" }}
               >
                 00 - naveen lakkaram
               </p>
               <p
-                className="hidden text-[10.5px] uppercase tracking-[0.32em] text-white/55 sm:block"
+                className="hidden text-[12.5px] uppercase tracking-[0.32em] text-white/55 sm:block"
                 style={{ fontFamily: "var(--font-mono)" }}
               >
                 st. louis, missouri · cdt
@@ -53,17 +56,17 @@ export default function HomePage() {
 
             <div>
               <p
-                className="mb-5 text-[11px] uppercase tracking-[0.32em] text-white/80 [text-shadow:0_1px_6px_rgba(0,0,0,0.7)] sm:text-white/55 sm:[text-shadow:none]"
+                className="mb-5 text-[13px] uppercase tracking-[0.32em] text-white/80 [text-shadow:0_1px_6px_rgba(0,0,0,0.7)] sm:text-white/55 sm:[text-shadow:none]"
                 style={{ fontFamily: "var(--font-mono)" }}
               >
                 software engineer · backend + cloud infrastructure
               </p>
               <HeroHeadline />
-              <p className="mt-4 max-w-md text-[14.5px] leading-relaxed text-white/90 [text-shadow:0_1px_8px_rgba(0,0,0,0.6),0_1px_2px_rgba(0,0,0,0.5)] sm:mt-5 sm:text-[17px] sm:text-white/65 sm:[text-shadow:none]">
-                4+ years building backend apis and microservices for
+              <p className="mt-4 max-w-md text-[16.5px] leading-relaxed text-white/90 [text-shadow:0_1px_8px_rgba(0,0,0,0.6),0_1px_2px_rgba(0,0,0,0.5)] sm:mt-5 sm:text-[19px] sm:text-white/65 sm:[text-shadow:none]">
+                5+ years building backend apis and microservices for
                 high-volume financial and fraud-management platforms. most
                 recently at <em className="not-italic text-white">
-                  cloudsky solutions
+                  cloudsky software
                 </em>
                 , automating aws infrastructure and cutting deploy times 60%.
               </p>
@@ -80,7 +83,7 @@ export default function HomePage() {
             aria-hidden
           >
             <span
-              className="text-[9.5px] uppercase tracking-[0.4em] text-white/45"
+              className="text-[11.5px] uppercase tracking-[0.4em] text-white/45"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               scroll

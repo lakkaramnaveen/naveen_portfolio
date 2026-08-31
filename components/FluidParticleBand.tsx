@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { useIsVisible, useReducedMotion } from "@/lib/scroll";
 import { usePerformanceTier } from "@/lib/performance";
 import { MagneticButton } from "@/components/MagneticButton";
+import { SceneErrorBoundary } from "@/components/SceneErrorBoundary";
 import type { PointerState } from "@/components/scenes/FluidParticleCanvas";
 import { CONTACT_EMAIL, GITHUB_HREF, LINKEDIN_HREF, RESUME_PDF_HREF } from "@/lib/site";
 
@@ -170,7 +171,7 @@ export function FluidParticleBand() {
             on it now, function (legibility + conversion) wins over decoration. */}
         <div className="absolute inset-0 z-20 flex flex-col items-center justify-center gap-5 px-5 sm:gap-7 sm:px-6">
           <p
-            className="text-[10.5px] uppercase tracking-[0.32em] text-white/85"
+            className="text-[12.5px] uppercase tracking-[0.32em] text-white/85"
             style={{ fontFamily: "var(--font-mono)" }}
           >
             04 - contact
@@ -189,7 +190,7 @@ export function FluidParticleBand() {
           </h2>
           <MagneticButton
             href={`mailto:${CONTACT_EMAIL}`}
-            className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-7 py-3.5 text-[14px] tracking-tight text-[var(--color-accent)] transition-colors hover:bg-[var(--color-accent-soft)] sm:mt-2 sm:py-4"
+            className="inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-7 py-3.5 text-[16px] tracking-tight text-[var(--color-accent)] transition-colors hover:bg-[var(--color-accent-soft)] sm:mt-2 sm:py-4"
           >
             let&apos;s talk →
           </MagneticButton>
@@ -200,7 +201,7 @@ export function FluidParticleBand() {
               it. kept smaller (13px) than the CTA (14px) so the visual
               hierarchy still reads CTA > secondary links. */}
           <div
-            className="mt-1 flex max-w-[20rem] flex-wrap items-center justify-center gap-2 text-[11px] uppercase tracking-[0.18em] sm:max-w-none sm:gap-2.5 sm:text-[13px] sm:tracking-[0.22em]"
+            className="mt-1 flex max-w-[20rem] flex-wrap items-center justify-center gap-2 text-[13px] uppercase tracking-[0.18em] sm:max-w-none sm:gap-2.5 sm:text-[15px] sm:tracking-[0.22em]"
             style={{ fontFamily: "var(--font-mono)" }}
           >
             <a
@@ -241,12 +242,14 @@ export function FluidParticleBand() {
             viewport so the heavy three.js chunk + WebGL context start as
             late as possible without visibly popping in. */}
         {shouldMountCanvas && (
-          <FluidParticleCanvas
-            key={tier}
-            pointerRef={pointerRef}
-            visible={visible}
-            tier={tier}
-          />
+          <SceneErrorBoundary>
+            <FluidParticleCanvas
+              key={tier}
+              pointerRef={pointerRef}
+              visible={visible}
+              tier={tier}
+            />
+          </SceneErrorBoundary>
         )}
       </div>
     </section>

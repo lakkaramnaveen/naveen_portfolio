@@ -20,7 +20,7 @@ export function SpecimenLayout({
       <div className="relative isolate flex min-h-0 flex-col justify-start overflow-hidden">
         <div className="pointer-events-none absolute -left-8 top-0 h-[55%] w-px bg-[linear-gradient(to_bottom,transparent,var(--project-tint),transparent)] opacity-70" />
         <div
-          className="mb-3 flex items-center gap-2 text-[10.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]"
+          className="mb-3 flex items-center gap-2 text-[12.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]"
           style={{ fontFamily: "var(--font-mono)" }}
         >
           <span>{section.eyebrow}</span>
@@ -33,7 +33,7 @@ export function SpecimenLayout({
         <h4 className="display max-w-[15ch] text-[clamp(1.9rem,3.4vw,3.7rem)] leading-[0.95] tracking-[-0.04em] text-[var(--color-text-invert)]">
           {section.title}
         </h4>
-        <p className="mt-5 text-[clamp(0.88rem,1vw,1.05rem)] leading-relaxed text-[var(--color-text-invert-muted)]">
+        <p className="mt-5 text-[clamp(1.03rem,1.1vw,1.2rem)] leading-relaxed text-[var(--color-text-invert-muted)]">
           {section.body}
         </p>
         {points.length > 0 ? (
@@ -41,10 +41,10 @@ export function SpecimenLayout({
             {points.map((point, i) => (
               <li
                 key={point}
-                className="grid grid-cols-[auto_1fr] items-baseline gap-3 text-[12.5px] leading-snug text-[var(--color-text-invert-muted)]"
+                className="grid grid-cols-[auto_1fr] items-baseline gap-3 text-[15.5px] leading-snug text-[var(--color-text-invert-muted)]"
               >
                 <span
-                  className="text-[9.5px] uppercase tracking-[0.22em] text-[var(--project-tint)]"
+                  className="text-[12.5px] uppercase tracking-[0.22em] text-[var(--project-tint)]"
                   style={{ fontFamily: "var(--font-mono)" }}
                 >
                   → {String(i + 1).padStart(2, "0")}
@@ -70,7 +70,7 @@ export function SpecimenLayout({
           />
           {primaryMedia?.label ? (
             <div
-              className="pointer-events-none absolute right-4 top-4 flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3 py-1 text-[10px] uppercase tracking-[0.28em] text-white/85 backdrop-blur-md"
+              className="pointer-events-none absolute right-4 top-4 flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3 py-1 text-[12px] uppercase tracking-[0.28em] text-white/85 backdrop-blur-md"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               <span className="h-1 w-1 rounded-full bg-[var(--project-tint)] shadow-[0_0_10px_var(--project-tint)]" />
@@ -88,7 +88,7 @@ export function SpecimenLayout({
             />
             {secondaryMedia.label ? (
               <div
-                className="pointer-events-none absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3 py-1 text-[10px] uppercase tracking-[0.28em] text-white/85 backdrop-blur-md"
+                className="pointer-events-none absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-white/15 bg-black/45 px-3 py-1 text-[12px] uppercase tracking-[0.28em] text-white/85 backdrop-blur-md"
                 style={{ fontFamily: "var(--font-mono)" }}
               >
                 <span className="h-1 w-1 rounded-full bg-[var(--project-tint)] shadow-[0_0_10px_var(--project-tint)]" />

@@ -175,7 +175,7 @@ body::-webkit-scrollbar {
 /* section index lockup (big oversize numerals top-left of a section). */
 .section-index {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.32em;
   text-transform: uppercase;
   color: var(--color-text-faint);
@@ -193,10 +193,10 @@ body::-webkit-scrollbar {
 .chip {
   display: inline-flex;
   align-items: center;
-  height: 26px;
-  padding: 0 10px;
+  height: 30px;
+  padding: 0 12px;
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 12.5px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--color-text-muted);

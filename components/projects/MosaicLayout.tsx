@@ -17,7 +17,7 @@ export function MosaicLayout({
       <div className="relative isolate flex min-h-0 flex-col justify-start overflow-hidden">
         <div className="pointer-events-none absolute -left-8 top-0 h-[72%] w-px bg-[linear-gradient(to_bottom,transparent,var(--project-tint),transparent)] opacity-70" />
         <p
-          className="mb-3 text-[10.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]"
+          className="mb-3 text-[12.5px] uppercase tracking-[0.32em] text-[var(--color-text-invert-faint)]"
           style={{ fontFamily: "var(--font-mono)" }}
         >
           {section.eyebrow}
@@ -26,13 +26,13 @@ export function MosaicLayout({
           {section.title}
         </h4>
         <div
-          className="mt-5 flex items-center gap-2 text-[10px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]"
+          className="mt-5 flex items-center gap-2 text-[12px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]"
           style={{ fontFamily: "var(--font-mono)" }}
         >
           <span className="h-px flex-1 bg-[linear-gradient(to_right,var(--project-tint),transparent)] opacity-60" />
           <span>note</span>
         </div>
-        <p className="mt-4 text-[clamp(0.9rem,1.05vw,1.1rem)] leading-relaxed text-[var(--color-text-invert-muted)]">
+        <p className="mt-4 text-[clamp(1.05rem,1.15vw,1.25rem)] leading-relaxed text-[var(--color-text-invert-muted)]">
           {section.body}
         </p>
       </div>
@@ -61,7 +61,7 @@ export function MosaicLayout({
           <div className="relative isolate overflow-hidden rounded-[1.5rem] border border-white/10 bg-[radial-gradient(circle_at_20%_0%,color-mix(in_oklab,var(--project-tint)_22%,transparent),transparent_38%),linear-gradient(135deg,rgba(255,255,255,0.1),rgba(255,255,255,0.04)_50%,rgba(255,255,255,0.07))] p-4 shadow-[0_18px_55px_-40px_rgba(0,0,0,0.9)] sm:p-5">
             <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[linear-gradient(to_right,transparent,var(--project-tint),transparent)] opacity-60" />
             <div
-              className="mb-3 flex items-center gap-2 text-[10px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]"
+              className="mb-3 flex items-center gap-2 text-[12px] uppercase tracking-[0.28em] text-[var(--color-text-invert-faint)]"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               <span>signal</span>
@@ -71,10 +71,10 @@ export function MosaicLayout({
               {points.map((point, i) => (
                 <li
                   key={point}
-                  className="grid grid-cols-[auto_1fr] gap-3 text-[12px] leading-snug text-[var(--color-text-invert-muted)]"
+                  className="grid grid-cols-[auto_1fr] gap-3 text-[15px] leading-snug text-[var(--color-text-invert-muted)]"
                 >
                   <span
-                    className="mt-[3px] text-[9.5px] uppercase tracking-[0.18em] text-[var(--project-tint)]"
+                    className="mt-[3px] text-[12.5px] uppercase tracking-[0.18em] text-[var(--project-tint)]"
                     style={{ fontFamily: "var(--font-mono)" }}
                   >
                     {String(i + 1).padStart(2, "0")}

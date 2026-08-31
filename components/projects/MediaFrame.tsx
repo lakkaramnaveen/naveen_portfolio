@@ -166,7 +166,7 @@ export function MediaFrame({
           <span className="h-1.5 w-1.5 rounded-full bg-white/15" />
         </div>
         <div
-          className="text-[9px] uppercase tracking-[0.22em] text-[var(--color-text-invert-faint)]"
+          className="text-[11px] uppercase tracking-[0.22em] text-[var(--color-text-invert-faint)]"
           style={{ fontFamily: "var(--font-mono)" }}
         >
           img slot
@@ -178,7 +178,7 @@ export function MediaFrame({
         <div className="h-2 w-2/5 rounded-full bg-white/10" />
       </div>
       <div
-        className="text-[10px] uppercase tracking-[0.24em] text-[var(--color-text-invert-faint)]"
+        className="text-[12px] uppercase tracking-[0.24em] text-[var(--color-text-invert-faint)]"
         style={{ fontFamily: "var(--font-mono)" }}
       >
         {label}

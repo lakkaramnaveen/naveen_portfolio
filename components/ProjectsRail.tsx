@@ -886,12 +886,12 @@ export function ProjectsRail() {
             >
               <span className="text-[18px] leading-none">←</span>
               <span className="flex flex-col gap-1">
-                <span className="text-[9px] uppercase tracking-[0.3em] text-white/55">
+                <span className="text-[11px] uppercase tracking-[0.3em] text-white/55">
                   previous
                 </span>
                 <span
                   ref={prevCueNameRef}
-                  className="text-[11px] uppercase tracking-[0.18em]"
+                  className="text-[13px] uppercase tracking-[0.18em]"
                 />
               </span>
             </div>
@@ -908,12 +908,12 @@ export function ProjectsRail() {
               style={{ fontFamily: "var(--font-mono)" }}
             >
               <span className="flex flex-col gap-1 text-right">
-                <span className="text-[9px] uppercase tracking-[0.3em] text-white/55">
+                <span className="text-[11px] uppercase tracking-[0.3em] text-white/55">
                   next
                 </span>
                 <span
                   ref={nextCueNameRef}
-                  className="text-[11px] uppercase tracking-[0.18em]"
+                  className="text-[13px] uppercase tracking-[0.18em]"
                 />
               </span>
               <span className="text-[18px] leading-none">→</span>
@@ -923,7 +923,7 @@ export function ProjectsRail() {
           <button
             type="button"
             onClick={() => jumpToIdxRef.current(0)}
-            className="absolute left-4 top-4 z-30 cursor-pointer text-[10.5px] uppercase tracking-[0.32em] text-[var(--color-text-faint)] transition-colors hover:text-white/85 sm:left-8 sm:top-8"
+            className="absolute left-4 top-4 z-30 cursor-pointer text-[12.5px] uppercase tracking-[0.32em] text-[var(--color-text-faint)] transition-colors hover:text-white/85 sm:left-8 sm:top-8"
             style={{ fontFamily: "var(--font-mono)" }}
             data-hoverable
             aria-label="reset to first project"
@@ -969,7 +969,7 @@ export function ProjectsRail() {
                   data-hoverable
                 >
                   <span
-                    className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2.5 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full border bg-black/55 px-2.5 py-1 text-[9.5px] uppercase tracking-[0.22em] text-white/95 opacity-0 backdrop-blur-md transition-opacity duration-150 group-hover:opacity-100"
+                    className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2.5 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full border bg-black/55 px-2.5 py-1 text-[11.5px] uppercase tracking-[0.22em] text-white/95 opacity-0 backdrop-blur-md transition-opacity duration-150 group-hover:opacity-100"
                     style={{
                       fontFamily: "var(--font-mono)",
                       borderColor:
@@ -993,7 +993,7 @@ export function ProjectsRail() {
               ))}
             </div>
             <p
-              className="pointer-events-auto hidden shrink-0 text-[10px] uppercase tracking-[0.28em] text-white/55 sm:block"
+              className="pointer-events-auto hidden shrink-0 text-[12px] uppercase tracking-[0.28em] text-white/55 sm:block"
               style={{ fontFamily: "var(--font-mono)" }}
             >
               scroll to translate
